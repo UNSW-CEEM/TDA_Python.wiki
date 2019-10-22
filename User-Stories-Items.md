@@ -1,0 +1,221 @@
+## Section: Load
+  - [ ] Select Load
+      - [ ] With demographic data
+      - [ ] Without demographic data
+  - [ ] Project Drop-down Menu
+      - [ ] Load project
+      - [ ] Save project
+      - [ ] Save project As
+      - [ ] Restart tool
+  - [ ] Load Drop-down Menu
+      - [ ] Import load data
+      - [ ] Delete load data
+      - [ ] Restore original load data
+      - [ ] Filtering load data
+          - [ ] Filter by maximum allowed missing data (%)
+          - [ ] Filter by down-sample users (Random Selection)
+      - [ ] Network Load
+          - [ ] Choose aggregation of whole load data
+          - [ ] Choose aggregation of filtered load data
+          - [ ] Choose synthetic network load
+          - [ ] Create new synthetic network load
+  - [ ] Tariff Drop-down Menu
+      - [ ] Create new tariff
+      - [ ] Get tariff info
+      - [ ] Reset network tariffs
+      - [ ] Reset retail tariffs
+      - [ ] Update tariffs
+  - [ ] Export Drop-down Menu
+      - [ ] Export results to excel 
+  - [ ] Plot Data
+      - [ ] Annual average profile
+      - [ ] Daily profiles
+      - [ ] Daily profile interquartile range
+      - [ ] Daily kWh histogram
+      - [ ] Average load duration curve
+      - [ ] Monthly average kWh
+      - [ ] Seasonal daily pattern
+  - [ ] No. of users Selected (Check if this is correctly displayed)
+  - [ ] Display Project Name (Top left corner) 
+---------------
+## Section: End User Tech
+  - [ ] Solar
+      - [ ] Input solar penetration
+      - [ ] Input mean system size 
+      - [ ] Input standard deviation
+      - [ ] Input solar profile
+  - [ ] Batteries
+      - [ ] Input battery penetration 
+      - [ ] Input mean power size 
+      - [ ] Input standard deviation of power size
+      - [ ] Input mean power/energy ratio
+      - [ ] Input standard deviation of mean power/energy ratio
+      - [ ] Select restriction
+      - [ ] Select operation strategy 
+  - [ ] Demand Response
+      - [ ] Input demand response penetration 
+      - [ ] Input mean load reduction
+      - [ ] Input standard deviation of mean load reduction
+      - [ ] Input mean response time 
+      - [ ] Input network peak limit for event 
+      - [ ] Select energy conservation
+  - [ ] Actions
+      - [ ] Create end user tech sample\
+      - [ ] Load end user tech sample from file
+      - [ ] Calculate sample net load profiles
+      - [ ] Save current sample to file
+  - [ ] Plot Data
+      - [ ] Annual average profile
+      - [ ] Annual average energy flow profile
+      - [ ] Daily profiles
+      - [ ] Daily profile interquartile range
+      - [ ] Daily kWh histogram
+      - [ ] Average load duration curve
+      - [ ] Monthly average kWh
+      - [ ] Seasonal daily pattern
+  - [ ] Display Project Name (Top left corner) 
+----------------
+## Section: Wholesale prices
+  - [ ] Pick year of wholesale prices
+  - [ ] Pick State in Australia
+  - [ ] Plot Data
+      - [ ] Annual profile
+      - [ ] Price duration curve
+  - [ ] Display Project Name (Top left corner) 
+----------------
+## Section: Tariffs
+  - [ ] Filter tariffs
+      - [ ] Select type
+      - [ ] Select state
+      - [ ] Select provider
+      - [ ] Select year
+  - [ ] Select tariff
+      - [ ] Tariff Details
+          - [ ] Display name
+          - [ ] Display type
+          - [ ] Display state
+  - [ ] Actions
+      - [ ] Edit Retail Tariff
+          - [ ] Add tariff component
+              - [ ] Daily
+                  - [ ] Change value
+                  - [ ] Delete daily tariff item
+              - [ ] Flat Rate
+                  - [ ] Change value
+                  - [ ] Delete flat tariff item
+              - [ ] Flat Rate Seasonal
+                  - [ ] Change name
+                  - [ ] Change month
+                  - [ ] Change value
+                  - [ ] Add flat seasonal rate items
+                  - [ ] Delete tariff items
+              - [ ] TOU
+                  - [ ] Change name
+                  - [ ] Change month
+                  - [ ] Change time intervals
+                  - [ ] Change value
+                  - [ ] Change weekday
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Change weekend
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Add TOU rate items
+                  - [ ] Delete TOU tariff items
+              - [ ] Demand
+                  - [ ] Change name
+                  - [ ] Change day average
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Change demand window length
+                  - [ ] Change min demand window 
+                  - [ ] Change min demand charge
+                  - [ ] Change month
+                  - [ ] Change number of peaks
+                  - [ ] Change time intervals
+                  - [ ] Change value
+                  - [ ] Change weekday
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Change weekend
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Add demand rate items
+                  - [ ] Delete demand tariff items 
+              - [ ] Block Annual
+                  - [ ] Change name
+                  - [ ] Change highbound
+                  - [ ] Change value 
+                  - [ ] Add block annual rate items
+                  - [ ] Delete block annual tariff items 
+              - [ ] Block Quarterly
+                  - [ ] Change name
+                  - [ ] Change highbound
+                  - [ ] Change value 
+                  - [ ] Add block quarterly rate items
+                  - [ ] Delete block quarterly tariff items 
+          - [ ] Save new version of tariff 
+          - [ ] Delete from active database
+      - [ ] Edit Network Tariff
+          - [ ] Add DUOS, TUOS ,NUOS tariff component 
+              - [ ] Daily
+                  - [ ] Change value
+                  - [ ] Delete daily tariff item
+              - [ ] Flat Rate
+                  - [ ] Change value
+                  - [ ] Delete flat tariff item
+              - [ ] Flat Rate Seasonal
+                  - [ ] Change name
+                  - [ ] Change month
+                  - [ ] Change value
+                  - [ ] Add flat seasonal rate items
+                  - [ ] Delete tariff items
+              - [ ] TOU
+                  - [ ] Change name
+                  - [ ] Change month
+                  - [ ] Change time intervals
+                  - [ ] Change value
+                  - [ ] Change weekday
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Change weekend
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Add TOU rate items
+                  - [ ] Delete TOU tariff items
+              - [ ] Demand
+                  - [ ] Change name
+                  - [ ] Change day average
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Change demand window length
+                  - [ ] Change min demand window 
+                  - [ ] Change min demand charge
+                  - [ ] Change month
+                  - [ ] Change number of peaks
+                  - [ ] Change time intervals
+                  - [ ] Change value
+                  - [ ] Change weekday
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Change weekend
+                      - [ ] True
+                      - [ ] False
+                  - [ ] Add demand rate items
+                  - [ ] Delete demand tariff items 
+              - [ ] Block Annual
+                  - [ ] Change name
+                  - [ ] Change highbound
+                  - [ ] Change value 
+                  - [ ] Add block annual rate items
+                  - [ ] Delete block annual tariff items 
+              - [ ] Block Quarterly
+                  - [ ] Change name
+                  - [ ] Change highbound
+                  - [ ] Change value 
+                  - [ ] Add block quarterly rate items
+                  - [ ] Delete block quarterly tariff items 
+          - [ ] Save new version of tariff 
+          - [ ] Delete from active database
+
+     
