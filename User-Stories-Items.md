@@ -157,7 +157,7 @@
           - [ ] Save new version of tariff 
           - [ ] Delete from active database
       - [ ] Edit Network Tariff
-          - [ ] Add DUOS, TUOS ,NUOS tariff component 
+          - [ ] Add DUOS/TUOS/NUOS tariff component 
               - [ ] Daily
                   - [ ] Change value
                   - [ ] Delete daily tariff item
@@ -217,5 +217,12 @@
                   - [ ] Delete block quarterly tariff items 
           - [ ] Save new version of tariff 
           - [ ] Delete from active database
+## Section: Results
+ - [ ] Calculate Results
+ - [ ] Bill info
+ - [ ] Load info
+ - [ ] Variable Correlations
+ - [ ] Bill components
+ 
 
      
