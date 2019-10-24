@@ -1,8 +1,11 @@
+## Start up
+- Got error due to no network_loads folder, wasn't being tracked by git, add folder, all fine
+
 ## Section: Load
   Last checked against commit ff2fde1
   - [ ] Select Load
-      - [ ] With demographic data
-      - [ ] Without demographic data
+      - [X] With demographic data (checked with SGSC.feather)
+      - [ ] Without demographic data (not working)
   - [ ] Project Drop-down Menu
       - [ ] Load project
       - [ ] Save project
