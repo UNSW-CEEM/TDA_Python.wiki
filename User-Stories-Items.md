@@ -90,78 +90,78 @@
 ----------------
 ## Section: Tariffs
   - [ ] Filter tariffs
-      - [ ] Select type
-      - [ ] Select state
-      - [ ] Select provider
-      - [ ] Select year
+      - [X] Select type
+      - [X] Select state
+      - [X] Select provider
+      - [ ] Select year **(My understanding is the data isn't in the new tariffs files, should we get rid of this)**
   - [ ] Select tariff
         **United Energy Demand Charge VIC 2019 (RESKW1R) causes error when selected, prevents subsequent tariff being displayed properly**
-      - [ ] Tariff Details
-          - [ ] Display name
-          - [ ] Display type
-          - [ ] Display state
+      - [X] Tariff Details
+          - [X] Display name
+          - [X] Display type
+          - [X] Display state
   - [ ] Actions
       - [ ] Edit Retail Tariff
           - [ ] Add tariff component
-              - [ ] Daily
-                  - [ ] Change value
-                  - [ ] Delete daily tariff item
-              - [ ] Flat Rate
-                  - [ ] Change value
-                  - [ ] Delete flat tariff item
-              - [ ] Flat Rate Seasonal
-                  - [ ] Change name
-                  - [ ] Change month
-                  - [ ] Change value
-                  - [ ] Add flat seasonal rate items
-                  - [ ] Delete tariff items
-              - [ ] TOU
-                  - [ ] Change name
-                  - [ ] Change month
-                  - [ ] Change time intervals
-                  - [ ] Change value
-                  - [ ] Change weekday
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Change weekend
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Add TOU rate items
-                  - [ ] Delete TOU tariff items
-              - [ ] Demand
-                  - [ ] Change name
-                  - [ ] Change day average
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Change demand window length
-                  - [ ] Change min demand window 
-                  - [ ] Change min demand charge
-                  - [ ] Change month
-                  - [ ] Change number of peaks
-                  - [ ] Change time intervals
-                  - [ ] Change value
-                  - [ ] Change weekday
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Change weekend
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Add demand rate items
-                  - [ ] Delete demand tariff items 
-              - [ ] Block Annual
-                  - [ ] Change name
-                  - [ ] Change highbound
-                  - [ ] Change value 
-                  - [ ] Add block annual rate items
-                  - [ ] Delete block annual tariff items 
-              - [ ] Block Quarterly
-                  - [ ] Change name
-                  - [ ] Change highbound
-                  - [ ] Change value 
-                  - [ ] Add block quarterly rate items
-                  - [ ] Delete block quarterly tariff items 
-          - [ ] Save new version of tariff 
-          - [ ] Delete from active database
+              - [X] Daily
+                  - [X] Change value
+                  - [X] Delete daily tariff item
+              - [X] Flat Rate
+                  - [X] Change value
+                  - [X] Delete flat tariff item
+              - [X] Flat Rate Seasonal
+                  - [X] Change name
+                  - [X] Change month
+                  - [X] Change value
+                  - [X] Add flat seasonal rate items
+                  - [X] Delete tariff items
+              - [X] TOU
+                  - [X] Change name
+                  - [X] Change month
+                  - [X] Change time intervals
+                  - [X] Change value
+                  - [X] Change weekday
+                      - [X] True
+                      - [X] False
+                  - [X] Change weekend
+                      - [X] True
+                      - [X] False
+                  - [X] Add TOU rate items
+                  - [X] Delete TOU tariff items
+              - [X] Demand
+                  - [X] Change name
+                  - [X] Change day average
+                      - [X] True
+                      - [X] False
+                  - [X] Change demand window length
+                  - [X] Change min demand window 
+                  - [X] Change min demand charge
+                  - [X] Change month
+                  - [X] Change number of peaks
+                  - [X] Change time intervals
+                  - [X] Change value
+                  - [X] Change weekday
+                      - [X] True
+                      - [X] False
+                  - [X] Change weekend
+                      - [X] True
+                      - [X] False
+                  - [X] Add demand rate items
+                  - [X] Delete demand tariff items 
+              - [X] Block Annual
+                  - [X] Change name
+                  - [X] Change highbound
+                  - [X] Change value 
+                  - [X] Add block annual rate items
+                  - [X] Delete block annual tariff items 
+              - [ ] Block Quarterly **(Sam as Block Annual at the moment, need to add quater column?)**
+                  - [X] Change name
+                  - [X] Change highbound
+                  - [X] Change value 
+                  - [X] Add block quarterly rate items
+                  - [X] Delete block quarterly tariff items 
+          - [X] Save new version of tariff 
+          - [X] Delete from active database
       - [ ] Edit Network Tariff
           - [ ] Add DUOS/TUOS/NUOS tariff component 
               - [ ] Daily
