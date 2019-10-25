@@ -1,6 +1,3 @@
-## Start up
-- Got error due to no network_loads folder, wasn't being tracked by git, add folder, all fine
-
 ## Section: Load
   Last checked against commit ff2fde1
   - [ ] Select Load
@@ -162,73 +159,73 @@
                   - [X] Delete block quarterly tariff items 
           - [X] Save new version of tariff 
           - [X] Delete from active database
-      - [ ] Edit Network Tariff
-          - [ ] Add DUOS/TUOS/NUOS tariff component 
-              - [ ] Daily
-                  - [ ] Change value
-                  - [ ] Delete daily tariff item
-              - [ ] Flat Rate
-                  - [ ] Change value
-                  - [ ] Delete flat tariff item
-              - [ ] Flat Rate Seasonal
-                  - [ ] Change name
-                  - [ ] Change month
-                  - [ ] Change value
-                  - [ ] Add flat seasonal rate items
-                  - [ ] Delete tariff items
-              - [ ] TOU
-                  - [ ] Change name
-                  - [ ] Change month
-                  - [ ] Change time intervals
-                  - [ ] Change value
-                  - [ ] Change weekday
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Change weekend
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Add TOU rate items
-                  - [ ] Delete TOU tariff items
-              - [ ] Demand
-                  - [ ] Change name
-                  - [ ] Change day average
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Change demand window length
-                  - [ ] Change min demand window 
-                  - [ ] Change min demand charge
-                  - [ ] Change month
-                  - [ ] Change number of peaks
-                  - [ ] Change time intervals
-                  - [ ] Change value
-                  - [ ] Change weekday
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Change weekend
-                      - [ ] True
-                      - [ ] False
-                  - [ ] Add demand rate items
-                  - [ ] Delete demand tariff items 
-              - [ ] Block Annual
-                  - [ ] Change name
-                  - [ ] Change highbound
-                  - [ ] Change value 
-                  - [ ] Add block annual rate items
-                  - [ ] Delete block annual tariff items 
-              - [ ] Block Quarterly
-                  - [ ] Change name
-                  - [ ] Change highbound
-                  - [ ] Change value 
-                  - [ ] Add block quarterly rate items
-                  - [ ] Delete block quarterly tariff items 
-          - [ ] Save new version of tariff 
-          - [ ] Delete from active database
+      - [X] Edit Network Tariff
+          - [X] Add DUOS/TUOS/NUOS tariff component 
+              - [X] Daily
+                  - [X] Change value
+                  - [X] Delete daily tariff item
+              - [X] Flat Rate
+                  - [X] Change value
+                  - [X] Delete flat tariff item
+              - [X] Flat Rate Seasonal
+                  - [X] Change name
+                  - [X] Change month
+                  - [X] Change value
+                  - [X] Add flat seasonal rate items
+                  - [X] Delete tariff items
+              - [X] TOU
+                  - [X] Change name
+                  - [X] Change month
+                  - [X] Change time intervals
+                  - [X] Change value
+                  - [X] Change weekday
+                      - [X] True
+                      - [X] False
+                  - [X] Change weekend
+                      - [X] True
+                      - [X] False
+                  - [X] Add TOU rate items
+                  - [X] Delete TOU tariff items
+              - [X] Demand
+                  - [X] Change name
+                  - [X] Change day average
+                      - [X] True
+                      - [X] False
+                  - [X] Change demand window length
+                  - [X] Change min demand window 
+                  - [X] Change min demand charge
+                  - [X] Change month
+                  - [X] Change number of peaks
+                  - [X] Change time intervals
+                  - [X] Change value
+                  - [X] Change weekday
+                      - [X] True
+                      - [X] False
+                  - [X] Change weekend
+                      - [X] True
+                      - [X] False
+                  - [X] Add demand rate items
+                  - [X] Delete demand tariff items 
+              - [X] Block Annual
+                  - [X] Change name
+                  - [X] Change highbound
+                  - [X] Change value 
+                  - [X] Add block annual rate items
+                  - [X] Delete block annual tariff items 
+              - [X] Block Quarterly
+                  - [X] Change name
+                  - [X] Change highbound
+                  - [X] Change value 
+                  - [X] Add block quarterly rate items
+                  - [X] Delete block quarterly tariff items 
+          - [X] Save new version of tariff 
+          - [X] Delete from active database
 ## Section: Results
- - [ ] Calculate Results
- - [ ] Bill info
- - [ ] Load info
- - [ ] Variable Correlations
- - [ ] Bill components
+ - [X] Calculate Results
+ - [X] Bill info
+ - [X] Load info
+ - [X] Variable Correlations
+ - [X] Bill components
  
 
      
