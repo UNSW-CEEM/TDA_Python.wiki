@@ -95,6 +95,7 @@
       - [ ] Select provider
       - [ ] Select year
   - [ ] Select tariff
+        **United Energy Demand Charge VIC 2019 (RESKW1R) causes error when selected, prevents subsequent tariff being displayed properly**
       - [ ] Tariff Details
           - [ ] Display name
           - [ ] Display type
