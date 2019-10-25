@@ -5,22 +5,19 @@
   Last checked against commit ff2fde1
   - [ ] Select Load
       - [X] With demographic data (checked with SGSC.feather)
-      - [ ] Without demographic data 
-```diff
-- (not working)
-```
+      - [ ] Without demographic data (not working)
 
   - [ ] Project Drop-down Menu
-      - [ ] <span style="color:red"> Load project (not working / needs to be moved to js)</span>
-      - [ ] <span style="color:red"> Save project (not working / needs to be moved to js)</span>
-      - [ ] <span style="color:red"> Save project As (not working / needs to be moved to js)</span>
+      - [ ] Load project (not working / needs to be moved to js)
+      - [ ] Save project (not working / needs to be moved to js)
+      - [ ] Save project As (not working / needs to be moved to js)
       - [X] Restart tool
   - [ ] Load Drop-down Menu
-      - [ ] <span style="color:red"> Import load data (not working)</span>
-      - [ ] <span style="color:red"> Delete load data (not working)</span>
-      - [ ] <span style="color:red"> Restore original load data (not tested properly as I couldn't import new data)</span>
+      - [ ] Import load data (not working)
+      - [ ] Delete load data (not working)
+      - [ ] Restore original load data (not tested properly as I couldn't import new data)</span>
       - [ ] Filtering load data
-          - [ ] <span style="color:red"> Filter by maximum allowed missing data (%)  (when set to 50% didn't appear to reduce the total number of users)</span>
+          - [ ]  Filter by maximum allowed missing data (%)  (when set to 50% didn't appear to reduce the total number of users)
           - [ ] Filter by down-sample users (Random Selection)
       - [ ] Network Load
           - [ ] Choose aggregation of whole load data
