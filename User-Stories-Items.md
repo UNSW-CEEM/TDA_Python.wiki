@@ -5,9 +5,10 @@
   Last checked against commit ff2fde1
   - [ ] Select Load
       - [X] With demographic data (checked with SGSC.feather)
-      - [ ] Without demographic data ```diff 
-                                      - (not working)
-                                      ```
+      - [ ] Without demographic data 
+```diff 
+- (not working)
+```
 
   - [ ] Project Drop-down Menu
       - [ ] <span style="color:red"> Load project (not working / needs to be moved to js)</span>
