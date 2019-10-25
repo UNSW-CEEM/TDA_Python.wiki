@@ -20,28 +20,28 @@
           - [ ]  Filter by maximum allowed missing data (%)  **(when set to 50% didn't appear to reduce the total number of users, then seems to have an effect once the demo filtering is changed, weird)**
           - [ ] Filter by down-sample users (Random Selection) **(didn't have any effect on SGSC data, then seems to have an effect once the demo filtering is changed, weird)**
       - [ ] Network Load
-          - [ ] Choose aggregation of whole load data
-          - [ ] Choose aggregation of filtered load data
-          - [ ] Choose synthetic network load
-          - [ ] Create new synthetic network load
+          - [ ] Choose aggregation of whole load data **(Network tariffs are broken so couldn't test)**
+          - [ ] Choose aggregation of filtered load data **(Network tariffs are broken so couldn't test)**
+          - [ ] Choose synthetic network load **(file dialog not working yet so can't test)**
+          - [ ] Create new synthetic network load **(file dialog not working yet so can't test)**
   - [ ] Tariff Drop-down Menu
-      - [ ] Create new tariff
-      - [ ] Get tariff info
-      - [ ] Reset network tariffs
-      - [ ] Reset retail tariffs
-      - [ ] Update tariffs
+      - [ ] Create new tariff **(Working but should also be changing active tab to Tariffs)**
+      - [ ] Get tariff info **(Not an option yet)**
+      - [X] Reset network tariffs **(but only lasted versions work, might need to restart version numbers)**
+      - [X] Reset retail tariffs **(but only lasted versions work, might need to restart version numbers)**
+      - [ ] Update tariffs **(Getting 404 error from API)**
   - [ ] Export Drop-down Menu
-      - [ ] Export results to excel 
+      - [ ] Export results to excel **(Broken, looks like from when we change the results type from dataframes to dicts)** 
   - [ ] Plot Data
-      - [ ] Annual average profile
-      - [ ] Daily profiles
-      - [ ] Daily profile interquartile range
-      - [ ] Daily kWh histogram
-      - [ ] Average load duration curve
-      - [ ] Monthly average kWh
-      - [ ] Seasonal daily pattern
-  - [ ] No. of users Selected (Check if this is correctly displayed)
-  - [ ] Display Project Name (Top left corner) 
+      - [X] Annual average profile
+      - [X] Daily profiles 
+      - [X] Daily profile interquartile range
+      - [X] Daily kWh histogram
+      - [X] Average load duration curve
+      - [X] Monthly average kWh
+      - [X] Seasonal daily pattern
+  - [X] No. of users Selected (Check if this is correctly displayed) **(Appears to be)**
+  - [ ] Display Project Name (Top left corner) **(Can't test as project saving not working)**
 ---------------
 ## Section: End User Tech
   - [ ] Solar
